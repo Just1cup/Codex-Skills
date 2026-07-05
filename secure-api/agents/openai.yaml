@@ -1,0 +1,4 @@
+interface:
+  display_name: "Secure API"
+  short_description: "Security and performance rules for APIs"
+  default_prompt: "Use $secure-api to review API client or endpoint code for security, performance, secrets, retries, validation, caching, and logging."

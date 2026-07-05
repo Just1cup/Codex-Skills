@@ -1,0 +1,4 @@
+interface:
+  display_name: "Secure Coding Knowledge Base"
+  short_description: "Official-doc secure coding reference set"
+  default_prompt: "Use $secure-coding-knowledge-base to align this code change with official docs and update the Reference Set."

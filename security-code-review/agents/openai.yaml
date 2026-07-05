@@ -1,0 +1,4 @@
+interface:
+  display_name: "Security Code Review"
+  short_description: "OWASP, MITRE and CVSS security reviews"
+  default_prompt: "Use $security-code-review to review this code for confirmed security vulnerabilities."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Code Quality Principles"
+  short_description: "YAGNI DRY KISS code quality guardrails"
+  default_prompt: "Use $code-quality-principles to keep this code change simple, maintainable, and aligned with YAGNI, DRY, and KISS."

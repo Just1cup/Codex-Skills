@@ -1,0 +1,4 @@
+interface:
+  display_name: "Session Recovery & Project Memory"
+  short_description: "Recover sessions and maintain project memory"
+  default_prompt: "Use $session-recovery-project-memory to recover prior project context and update repository memory."
