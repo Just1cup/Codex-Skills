@@ -1,0 +1,4 @@
+interface:
+  display_name: "Debugging Sistemático"
+  short_description: "Diagnóstico de bugs em cinco etapas"
+  default_prompt: "Use $debugging-sistematico para reproduzir, diagnosticar, corrigir e validar este bug."

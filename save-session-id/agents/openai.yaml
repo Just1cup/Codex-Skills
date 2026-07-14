@@ -1,0 +1,4 @@
+interface:
+  display_name: "Save Session ID"
+  short_description: "Record the current Codex session ID"
+  default_prompt: "Use $save-session-id before ending this Codex session."
